@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Toptal Interview — Answer Maps</title>
+<style>
+  :root{
+    --ink:#1d2433; --muted:#5b6475; --line:#d9dee8; --bg:#f7f8fb;
+    --c1:#2f6fed; --c2:#0e9f6e; --c3:#d97706; --c4:#7c3aed; --c5:#db2777; --c6:#0891b2; --c7:#4f46e5; --c8:#64748b; --c9:#b45309; --c10:#059669; --c11:#dc2626; --c12:#0284c7; --c13:#9333ea; --c14:#ca8a04; --c15:#0f766e; --c16:#be123c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 24px 40px}
+  h1{font-size:24px;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 20px}
+  .rules{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+  .rule{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px}
+  .rule b{color:var(--ink)}
+  .map{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px 14px;margin-bottom:16px;border-left:6px solid var(--accent)}
+  .head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+  .num{background:var(--accent);color:#fff;border-radius:8px;font-weight:700;font-size:13px;padding:2px 8px}
+  .title{font-weight:700;font-size:17px}
+  .when{color:var(--muted);font-size:13px}
+  .mnemonic{margin-left:auto;font-weight:700;letter-spacing:.06em;color:var(--accent);font-size:14px}
+  .flow{display:flex;align-items:stretch;gap:0;flex-wrap:wrap;row-gap:10px}
+  .step{display:flex;align-items:center}
+  .box{min-width:96px;max-width:150px;background:color-mix(in srgb,var(--accent) 9%,#fff);border:1.5px solid color-mix(in srgb,var(--accent) 45%,#fff);border-radius:10px;padding:8px 10px;text-align:center}
+  .box .n{font-weight:700;font-size:14px}
+  .box .q{font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.3}
+  .box.key{background:var(--accent);border-color:var(--accent)}
+  .box.key .n,.box.key .q{color:#fff}
+  .phase{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .plabel{writing-mode:horizontal-tb;min-width:92px;font-weight:700;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+  .box.b2b{border-style:dashed;border-width:2px}
+  .tag{background:#fff4d6;color:#8a5a00;border:1px solid #f1d58a;border-radius:999px;font-size:11.5px;font-weight:600;padding:1px 8px}
+  .section{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:26px 0 10px}
+  .arrow{color:color-mix(in srgb,var(--accent) 70%,#fff);font-size:18px;padding:0 5px;font-weight:700}
+  .say{margin-top:10px;font-size:13px;color:var(--muted)}
+  .say i{color:var(--ink)}
+  .legend{font-size:12.5px;color:var(--muted);margin-top:18px}
+  .legend span{display:inline-block;width:12px;height:12px;border-radius:3px;background:#333;vertical-align:-1px;margin-right:4px}
+  @media print{body{background:#fff}.wrap{padding:8px}.map{break-inside:avoid;margin-bottom:8px;padding:10px 12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Toptal PM Interview — Answer Maps</h1>
+  <p class="sub">Say the map out loud first, walk it left to right, and always land on a recommendation. Filled boxes are where you lost points in the mock.</p>
+
+  <div class="rules">
+    <div class="rule"><b>Signpost</b> — "I'll cover 3 things…"</div>
+    <div class="rule"><b>Assume out loud</b> — "stop me if that's wrong"</div>
+    <div class="rule"><b>Numbers &gt; adjectives</b></div>
+    <div class="rule"><b>Say "I"</b>, not only "we"</div>
+    <div class="rule"><b>Land the plane</b> — recap + recommendation</div>
+    <div class="rule"><b>Check in once</b>, at the end</div>
+  </div>
+
+  <!-- 1 -->
+  <div class="map" style="--accent:var(--c1)">
+    <div class="head"><span class="num">1</span><span class="title">Tell me about yourself</span><span class="when">60–90 sec</span><span class="mnemonic">H · P · P · W</span></div>
+    <div class="flow">
+      <div class="step"><div class="box key"><div class="n">Headline</div><div class="q">who you are + what you do best</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Present</div><div class="q">role, team of 22, 1–2 wins + numbers</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Past</div><div class="q">eng → sales → founder → product</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Why Toptal</div><div class="q">why client work, why now</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Hand-off</div><div class="q">"happy to go deep"</div></div></div>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="map" style="--accent:var(--c2)">
+    <div class="head"><span class="num">2</span><span class="title">Project deep dive</span><span class="when">2–3 min</span><span class="mnemonic">P · E · B · D · T · R · L</span></div>
+    <div class="flow">
+      <div class="step"><div class="box"><div class="n">Problem</div><div class="q">who hurt, how much</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Evidence</div><div class="q">how you <i>knew</i>: interviews, data, design partner</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Bet</div><div class="q">what you chose to build</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Decision</div><div class="q">one call <b>I</b> made</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Trade-off</div><div class="q">what it cost, why still right</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Result</div><div class="q">a number</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Learning</div><div class="q">what you'd change</div></div></div>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="map" style="--accent:var(--c3)">
+    <div class="head"><span class="num">3</span><span class="title">Client estimate — "When &amp; how much?"</span><span class="when">5–8 min</span><span class="mnemonic">A · C · E · E · C · R · V · N</span></div>
+    <div class="flow">
+      <div class="step"><div class="box key"><div class="n">Acknowledge</div><div class="q">"you need a number — you'll get a range"</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Clarify</div><div class="q">ONE batch of 4–6 Qs</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Explain</div><div class="q">points = relative size; velocity → dates</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Estimate</div><div class="q">MVP · phases · weeks · people×rate×time +15%</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Confidence</div><div class="q">±30% now, ±10% after 2 sprints</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Risks</div><div class="q">top 2 + mitigation</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Value</div><div class="q">tie to their business number</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Next step</div><div class="q">"does this work for the board?"</div></div></div>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="map" style="--accent:var(--c4)">
+    <div class="head"><span class="num">4</span><span class="title">Product design case — "Design X for Y"</span><span class="when">~20 min</span><span class="mnemonic">CUPS · MMCRG · R</span></div>
+    <div class="flow">
+      <div class="step"><div class="box key"><div class="n">Clarify</div><div class="q">3–5 Qs to client, then assume</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Users</div><div class="q">buyer · user · supply · partners → pick 1 segment</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Problem</div><div class="q">job to be done, today's workaround</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Solutions</div><div class="q">3–4 options → rank → pick</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">MVP</div><div class="q">in / <b>out</b> list</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Metrics</div><div class="q">North Star + inputs + guardrail</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Cost</div><div class="q">team · timeline · $ · buy vs build</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Risks</div><div class="q">top 3 + fixes</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">GTM</div><div class="q">first market, channel, price</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Recap</div><div class="q">30-sec recommendation</div></div></div>
+    </div>
+    <div class="say">Opening line: <i>"I'll ask a few questions, then cover users, the problem, options and an MVP, and finish with metrics, cost, risks and go-to-market."</i></div>
+  </div>
+
+  <!-- 4B -->
+  <div class="map" style="--accent:var(--c9)">
+    <div class="head"><span class="num">4B</span><span class="title">B2B SaaS product case — "Design a tool for [business users]"</span><span class="when">~20 min</span><span class="mnemonic">UNDERSTAND → BUILD → SELL</span></div>
+    <div class="phase"><span class="plabel">1 · Understand</span>
+      <div class="flow">
+        <div class="step"><div class="box"><div class="n">Clarify</div><div class="q">company, ICP (size, industry), goal: new product or expansion?</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box b2b"><div class="n">Stakeholders</div><div class="q">economic buyer · champion · end users · admin / IT</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Workflow &amp; pain</div><div class="q">today's process, tools, hand-offs, where it breaks</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box b2b"><div class="n">Value / ROI</div><div class="q">quantify: hours saved, revenue won, errors cut</div></div></div>
+      </div>
+    </div>
+    <div class="phase"><span class="plabel">2 · Build</span>
+      <div class="flow">
+        <div class="step"><div class="box"><div class="n">Solutions</div><div class="q">3–4 options → rank → pick (fit into existing workflow)</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">MVP</div><div class="q">one core workflow end to end + out list</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box b2b"><div class="n">Enterprise must-haves</div><div class="q">integrations · SSO / roles · data security · audit</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Cost &amp; plan</div><div class="q">team · phases · $ · build vs buy</div></div></div>
+      </div>
+    </div>
+    <div class="phase"><span class="plabel">3 · Sell &amp; prove</span>
+      <div class="flow">
+        <div class="step"><div class="box b2b"><div class="n">Pricing</div><div class="q">per seat · usage · tiers · value-based</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box b2b"><div class="n">GTM motion</div><div class="q">design partners → pilot → case study; sales-led vs PLG</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Metrics</div><div class="q">time-to-value · activation · weekly active accounts · NRR · churn</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Risks</div><div class="q">integration, data trust, change management, long sales cycle</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Recap</div><div class="q">who it's for, the ROI, first 3 customers</div></div></div>
+      </div>
+    </div>
+    <div class="say">Dashed boxes = what makes B2B different from consumer cases. Opening line: <i>"In B2B the buyer and the user are often different people, so I'll map the stakeholders and the ROI first, then the MVP and what it takes to sell it."</i></div>
+  </div>
+
+  <!-- 5 -->
+  <div class="map" style="--accent:var(--c5)">
+    <div class="head"><span class="num">5</span><span class="title">Go-to-market / scale — "It worked, now scale it"</span><span class="when">5–8 min</span><span class="mnemonic">D · P · S · E · O · B · M</span></div>
+    <div class="flow">
+      <div class="step"><div class="box"><div class="n">Diagnose</div><div class="q">why did the pilot work? is it repeatable?</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Playbook</div><div class="q">city launch kit: supply, demand, ops</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Sequence</div><div class="q">which cities first, and why</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Engine</div><div class="q">channels, pricing, referrals</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Org &amp; cost</div><div class="q">team per city, budget, payback</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">What breaks</div><div class="q">#1 risk at scale + early signal</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Metrics</div><div class="q">gates to unlock next city</div></div></div>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="map" style="--accent:var(--c6)">
+    <div class="head"><span class="num">6</span><span class="title">Metrics — "How would you measure success of X?"</span><span class="when">2–4 min</span><span class="mnemonic">G · N · I · G · A</span></div>
+    <div class="flow">
+      <div class="step"><div class="box"><div class="n">Goal</div><div class="q">what the business / user wins</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">North Star</div><div class="q">1 metric = value delivered (e.g. safe rides/week)</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Inputs</div><div class="q">2–3 drivers: acquisition, activation, retention, frequency</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Guardrail</div><div class="q">what must NOT get worse (safety, quality, cost)</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Action</div><div class="q">target, review cadence, what you'd do if it drops</div></div></div>
+    </div>
+    <div class="say">Opening line: <i>"I'd start from the goal, pick one North Star, break it into 2–3 inputs I can move, and add a guardrail so we don't win the wrong way."</i></div>
+  </div>
+
+  <!-- 7 -->
+  <div class="map" style="--accent:var(--c7)">
+    <div class="head"><span class="num">7</span><span class="title">Prioritization — "Which would you build first?"</span><span class="when">3–5 min</span><span class="mnemonic">G · O · C · R · P · V</span></div>
+    <div class="flow">
+      <div class="step"><div class="box"><div class="n">Goal</div><div class="q">what we're optimising for right now</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Options</div><div class="q">list 3–5 candidates</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Criteria</div><div class="q">impact · effort · risk · confidence (RICE / 2x2)</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Rank</div><div class="q">rough score, out loud</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box key"><div class="n">Pick + Not doing</div><div class="q">the winner AND what you're deliberately leaving out</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Validate</div><div class="q">cheapest test before full build</div></div></div>
+    </div>
+    <div class="say">Opening line: <i>"Given the goal is X, I'll score these on impact, effort and risk — then tell you what I'd build first and what I'd park."</i></div>
+  </div>
+
+  <!-- 8 -->
+  <div class="map" style="--accent:var(--c8)">
+    <div class="head"><span class="num">8</span><span class="title">Stakeholder / conflict — "Tell me about a time…"</span><span class="when">2 min</span><span class="mnemonic">S · S · A · O · L</span></div>
+    <div class="flow">
+      <div class="step"><div class="box"><div class="n">Situation</div><div class="q">context in 1–2 lines</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Stakes</div><div class="q">what each side wanted, and why it mattered</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Action (I)</div><div class="q">what <b>you</b> did: data, 1:1s, trade-off you proposed</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Outcome</div><div class="q">result + a number; relationship after</div></div><span class="arrow">→</span></div>
+      <div class="step"><div class="box"><div class="n">Learning</div><div class="q">what you do differently now</div></div></div>
+    </div>
+    <div class="say">Tip: <i>show empathy for the other side — a client-facing screener is testing how you'll handle their clients.</i></div>
+  </div>
+
+  <div class="section">More question types</div>
+  <div class="map" style="--accent:var(--c10)">
+    <div class="head"><span class="num">9</span><span class="title">First 30/60/90 days with a new client</span><span class="when">3–5 min</span><span class="tag">⭐ Toptal-likely</span><span class="mnemonic">L · A · Q · R · E · R</span></div>
+    <div class="flow"><div class="step"><div class="box"><div class="n">Listen</div><div class="q">wk 1–2: stakeholder 1:1s, goals, what success means to them</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Audit</div><div class="q">product, data, backlog, team, process</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Quick win</div><div class="q">by day 30: one visible, low-risk improvement</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Roadmap</div><div class="q">by day 60: priorities agreed, what we're NOT doing</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Execute</div><div class="q">by day 90: rituals running, first big item shipped</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Report</div><div class="q">success metrics + weekly update cadence</div></div></div></div>
+    <div class="say">Opening line: <i>"First 30 days I listen and earn trust, by 60 we agree the plan, by 90 we're shipping against it — with a quick win early so you see value fast."</i></div>
+  </div>
+  <div class="map" style="--accent:var(--c11)">
+    <div class="head"><span class="num">10</span><span class="title">Scope creep / difficult client — "CEO wants X added mid-sprint"</span><span class="when">2–4 min</span><span class="tag">⭐ Toptal-likely</span><span class="mnemonic">L · W · Q · O · R · D</span></div>
+    <div class="flow"><div class="step"><div class="box"><div class="n">Listen</div><div class="q">don't say no straight away; acknowledge</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Why</div><div class="q">the business reason behind the ask; how urgent really?</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Quantify</div><div class="q">impact: what slips, cost, risk to the current goal</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Options</div><div class="q">swap it in for something · phase it · add budget/people · next sprint</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Recommend</div><div class="q">your pick and why</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Document</div><div class="q">decision log / change request; inform the team</div></div></div></div>
+    <div class="say">Opening line: <i>"I'd treat it as a trade-off decision for the client to make with full information, not a yes or no from me."</i></div>
+  </div>
+  <div class="map" style="--accent:var(--c12)">
+    <div class="head"><span class="num">11</span><span class="title">Live artifacts — user story &amp; PRD (screen share)</span><span class="when">5–10 min</span><span class="tag">⭐ Toptal-likely</span><span class="mnemonic">STORY · PRD</span></div>
+    
+    <div class="phase"><span class="plabel">User story</span>
+      <div class="flow">
+        <div class="step"><div class="box"><div class="n">As a…</div><div class="q">specific user (e.g. parent)</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">I want…</div><div class="q">the action</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">So that…</div><div class="q">the outcome / value</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Acceptance criteria</div><div class="q">Given / When / Then; 3–5, incl. edge cases</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">INVEST check</div><div class="q">Independent, Negotiable, Valuable, Estimable, Small, Testable</div></div></div>
+      </div>
+    </div>
+    <div class="phase"><span class="plabel">PRD outline</span>
+      <div class="flow">
+        <div class="step"><div class="box"><div class="n">Problem</div><div class="q">+ evidence</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Goals / Non-goals</div><div class="q">what's in, what's out</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Users</div><div class="q">personas, use cases</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Requirements</div><div class="q">must / should / could</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Flows</div><div class="q">key screens / journey</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Metrics</div><div class="q">success + guardrail</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Risks &amp; open Qs</div><div class="q">dependencies</div></div><span class="arrow">→</span></div>
+        <div class="step"><div class="box"><div class="n">Release plan</div><div class="q">phases, dates</div></div></div>
+      </div>
+    </div>
+    <div class="say">Tip: <i>have a blank Google Doc / Notion page open; write as you talk. Example: "Given a parent has set a pickup code, when the driver arrives, then the ride starts only after the code is confirmed."</i></div>
+  </div>
+  <div class="map" style="--accent:var(--c13)">
+    <div class="head"><span class="num">12</span><span class="title">Metric drop / root cause — "Bookings fell 20% last week"</span><span class="when">5–8 min</span><span class="tag">⭐ Toptal-likely</span><span class="mnemonic">C · D · I · S · T · H · F</span></div>
+    <div class="flow"><div class="step"><div class="box"><div class="n">Clarify</div><div class="q">which metric, how defined, how big, since when, sudden or gradual?</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Data check</div><div class="q">tracking bug? dashboard change? logging outage?</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Internal / external</div><div class="q">our releases, pricing, ops vs seasonality, competitor, news</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Segment</div><div class="q">platform · geography · new vs returning · funnel step</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Timeline</div><div class="q">line up the drop with releases and events</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Hypotheses</div><div class="q">rank 2–3 likely causes; how you'd confirm each</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Fix &amp; prevent</div><div class="q">short-term fix, long-term guardrail / alert</div></div></div></div>
+    <div class="say">Opening line: <i>"Before guessing causes I'd confirm the drop is real, then narrow it down by segment and timeline."</i></div>
+  </div>
+  <div class="map" style="--accent:var(--c14)">
+    <div class="head"><span class="num">13</span><span class="title">Improve a product / "What's your favourite product?"</span><span class="when">3–5 min</span><span class="tag">⭐ Toptal-likely</span><span class="mnemonic">M · U · P · I · P · S · M</span></div>
+    <div class="flow"><div class="step"><div class="box"><div class="n">Mission</div><div class="q">what the product is for, business model</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Users</div><div class="q">pick one segment</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Pain points</div><div class="q">2–3 for that segment</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Ideas</div><div class="q">3 options</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Prioritize</div><div class="q">impact vs effort</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Solution</div><div class="q">describe the winner concretely</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Metrics</div><div class="q">how you'd know it worked</div></div></div></div>
+    <div class="say">Favourite product: <i>name it → who it's for → the one design choice that makes it great → how it makes money → one thing you'd improve (then run steps 2–7). Have one ready.</i></div>
+  </div>
+  <div class="map" style="--accent:var(--c15)">
+    <div class="head"><span class="num">14</span><span class="title">AI product — "How do you know your AI feature works?"</span><span class="when">3–5 min</span><span class="mnemonic">W · D · A · E · G · C · M</span></div>
+    <div class="flow"><div class="step"><div class="box"><div class="n">Why AI</div><div class="q">is AI the right tool? what does it do better than rules?</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Data</div><div class="q">what data, quality, access, permissions</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Approach</div><div class="q">LLM + retrieval · fine-tune · buy vs build</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Evals</div><div class="q">golden test set, accuracy, hallucination rate, human review</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Guardrails</div><div class="q">citations, confidence, human-in-the-loop, fallbacks</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Cost &amp; latency</div><div class="q">cost per query, response time</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Adoption</div><div class="q">usage, trust, tasks completed without an expert</div></div></div></div>
+    <div class="say">Your edge: <i>use CortexEye and the pricing agents as live examples — e.g. how you handled wrong answers and earned planner trust.</i></div>
+  </div>
+
+  <div class="map" style="--accent:var(--c16)">
+    <div class="head"><span class="num">15</span><span class="title">Pricing — "How would you price this?"</span><span class="when">3–5 min</span><span class="tag">⭐ Laurie-likely</span><span class="mnemonic">V · M · M · T · A · E</span></div>
+    <div class="flow"><div class="step"><div class="box"><div class="n">Value</div><div class="q">worth to the customer in $ (ROI)</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Value metric</div><div class="q">seats · usage · locations</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Model</div><div class="q">subscription · usage · hybrid; cost = floor</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Tiers</div><div class="q">good / better / best + add-ons</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Anchor &amp; test</div><div class="q">10–20% of ROI; vs competitors; design partners</div></div><span class="arrow">→</span></div><div class="step"><div class="box"><div class="n">Enable sales</div><div class="q">pricing guide, discounts, ROI calculator</div></div></div></div>
+    <div class="say">Opening line: <i>"I'd start from the value to the customer, pick what the price should scale with, then package it into tiers and test it with a few customers."</i></div>
+  </div>
+
+  <p class="legend"><span style="background:#555"></span> Filled box = a step you skipped or under-delivered in Mock #1 — practise these first.</p>
+</div>
+</body>
+</html>
